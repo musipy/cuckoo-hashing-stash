@@ -1,0 +1,90 @@
+m=  1024 a=0.300 T= 2097152 s0:703 s1:4 s2:0 s3:0  kicks/ins=0.0238 (4.8s)
+m=  1024 a=0.350 T= 2097152 s0:2491 s1:19 s2:0 s3:0  kicks/ins=0.0399 (5.2s)
+m=  1024 a=0.400 T= 2097152 s0:9870 s1:326 s2:16 s3:1  kicks/ins=0.0658 (6.3s)
+m=  1024 a=0.425 T= 2097152 s0:21640 s1:1245 s2:97 s3:13  kicks/ins=0.0858 (6.8s)
+m=  1024 a=0.450 T= 2097152 s0:51686 s1:5503 s2:772 s3:131  kicks/ins=0.1168 (7.2s)
+m=  1024 a=0.475 T= 2097152 s0:128343 s1:23677 s2:5099 s3:1127  kicks/ins=0.1701 (7.6s)
+m=  1024 a=0.490 T= 2097152 s0:220869 s1:56054 s2:15520 s3:4473  kicks/ins=0.2255 (7.9s)
+m=  2048 a=0.300 T= 1048576 s0:168 s1:0 s2:0 s3:0  kicks/ins=0.0237 (4.2s)
+m=  2048 a=0.350 T= 1048576 s0:639 s1:5 s2:0 s3:0  kicks/ins=0.0394 (5.2s)
+m=  2048 a=0.400 T= 1048576 s0:2822 s1:64 s2:0 s3:0  kicks/ins=0.0637 (6.1s)
+m=  2048 a=0.425 T= 1048576 s0:6796 s1:298 s2:19 s3:2  kicks/ins=0.0817 (6.4s)
+m=  2048 a=0.450 T= 1048576 s0:18168 s1:1570 s2:185 s3:27  kicks/ins=0.1069 (7.0s)
+m=  2048 a=0.475 T= 1048576 s0:54632 s1:9378 s2:1928 s3:408  kicks/ins=0.1486 (7.4s)
+m=  2048 a=0.490 T= 1048576 s0:105725 s1:26646 s2:7553 s3:2262  kicks/ins=0.1909 (7.8s)
+m=  4096 a=0.300 T=  524288 s0:46 s1:0 s2:0 s3:0  kicks/ins=0.0236 (4.5s)
+m=  4096 a=0.350 T=  524288 s0:166 s1:2 s2:0 s3:0  kicks/ins=0.0392 (5.3s)
+m=  4096 a=0.400 T=  524288 s0:772 s1:7 s2:0 s3:0  kicks/ins=0.0631 (6.1s)
+m=  4096 a=0.425 T=  524288 s0:1950 s1:53 s2:2 s3:0  kicks/ins=0.0802 (6.7s)
+m=  4096 a=0.450 T=  524288 s0:5978 s1:395 s2:55 s3:6  kicks/ins=0.1034 (7.1s)
+m=  4096 a=0.475 T=  524288 s0:21828 s1:3419 s2:654 s3:132  kicks/ins=0.1388 (7.7s)
+m=  4096 a=0.490 T=  524288 s0:49110 s1:12442 s2:3556 s3:1021  kicks/ins=0.1740 (7.8s)
+m=  8192 a=0.300 T=  262144 s0:8 s1:0 s2:0 s3:0  kicks/ins=0.0236 (4.4s)
+m=  8192 a=0.350 T=  262144 s0:49 s1:0 s2:0 s3:0  kicks/ins=0.0391 (5.2s)
+m=  8192 a=0.400 T=  262144 s0:202 s1:3 s2:0 s3:0  kicks/ins=0.0630 (6.2s)
+m=  8192 a=0.425 T=  262144 s0:525 s1:9 s2:0 s3:0  kicks/ins=0.0797 (7.1s)
+m=  8192 a=0.450 T=  262144 s0:1808 s1:63 s2:2 s3:0  kicks/ins=0.1021 (7.5s)
+m=  8192 a=0.475 T=  262144 s0:8173 s1:1055 s2:184 s3:31  kicks/ins=0.1347 (8.1s)
+m=  8192 a=0.490 T=  262144 s0:21923 s1:5272 s2:1474 s3:401  kicks/ins=0.1659 (8.2s)
+m= 16384 a=0.300 T=  131072 s0:0 s1:0 s2:0 s3:0  kicks/ins=0.0236 (4.5s)
+m= 16384 a=0.350 T=  131072 s0:17 s1:0 s2:0 s3:0  kicks/ins=0.0391 (5.4s)
+m= 16384 a=0.400 T=  131072 s0:51 s1:0 s2:0 s3:0  kicks/ins=0.0629 (6.5s)
+m= 16384 a=0.425 T=  131072 s0:135 s1:2 s2:0 s3:0  kicks/ins=0.0796 (6.9s)
+m= 16384 a=0.450 T=  131072 s0:474 s1:11 s2:0 s3:0  kicks/ins=0.1016 (7.3s)
+m= 16384 a=0.475 T=  131072 s0:2899 s1:302 s2:42 s3:7  kicks/ins=0.1332 (7.6s)
+m= 16384 a=0.490 T=  131072 s0:9517 s1:2082 s2:557 s3:158  kicks/ins=0.1620 (8.0s)
+maxloop a=0.45 L=25: P(S>0)=0.3460 P(E>0)=0.0040
+maxloop a=0.45 L=50: P(S>0)=0.0240 P(E>0)=0.0040
+maxloop a=0.45 L=100: P(S>0)=0.0046 P(E>0)=0.0040
+maxloop a=0.45 L=200: P(S>0)=0.0040 P(E>0)=0.0040
+maxloop a=0.45 L=500: P(S>0)=0.0040 P(E>0)=0.0040
+maxloop a=0.45 L=1000: P(S>0)=0.0040 P(E>0)=0.0040
+maxloop a=0.475 L=25: P(S>0)=0.7798 P(E>0)=0.0221
+maxloop a=0.475 L=50: P(S>0)=0.1716 P(E>0)=0.0221
+maxloop a=0.475 L=100: P(S>0)=0.0331 P(E>0)=0.0221
+maxloop a=0.475 L=200: P(S>0)=0.0222 P(E>0)=0.0221
+maxloop a=0.475 L=500: P(S>0)=0.0221 P(E>0)=0.0221
+maxloop a=0.475 L=1000: P(S>0)=0.0221 P(E>0)=0.0221
+maxloop a=0.49 L=25: P(S>0)=0.9481 P(E>0)=0.0745
+maxloop a=0.49 L=50: P(S>0)=0.4297 P(E>0)=0.0745
+maxloop a=0.49 L=100: P(S>0)=0.1226 P(E>0)=0.0745
+maxloop a=0.49 L=200: P(S>0)=0.0756 P(E>0)=0.0745
+maxloop a=0.49 L=500: P(S>0)=0.0745 P(E>0)=0.0745
+maxloop a=0.49 L=1000: P(S>0)=0.0745 P(E>0)=0.0745
+done in 271s
+{'quantity': 'stash', 'alpha': 0.3, 's': 0, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.124, 'slope_last_two': -1.524, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.35, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.81, 'slope_last_two': -0.527, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.4, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.9, 'slope_last_two': -0.986, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.4, 's': 1, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -1.771, 'slope_last_two': -2.193, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.425, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.834, 'slope_last_two': -0.959, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.425, 's': 1, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.383, 'slope_last_two': -1.558, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.45, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.687, 'slope_last_two': -0.931, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.45, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -1.257, 'slope_last_two': -1.518, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.45, 's': 2, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -0.906, 'slope_last_two': -0.75, 'predicted': -3}
+{'quantity': 'stash', 'alpha': 0.45, 's': 3, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -1.224, 'slope_last_two': -1.17, 'predicted': -4}
+{'quantity': 'stash', 'alpha': 0.475, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.368, 'slope_last_two': -0.495, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.475, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.574, 'slope_last_two': -0.805, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.475, 's': 2, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.724, 'slope_last_two': -1.131, 'predicted': -3}
+{'quantity': 'stash', 'alpha': 0.475, 's': 3, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.838, 'slope_last_two': -1.147, 'predicted': -4}
+{'quantity': 'stash', 'alpha': 0.49, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.134, 'slope_last_two': -0.204, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.49, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.184, 'slope_last_two': -0.34, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.49, 's': 2, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.196, 'slope_last_two': -0.404, 'predicted': -3}
+{'quantity': 'stash', 'alpha': 0.49, 's': 3, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.214, 'slope_last_two': -0.344, 'predicted': -4}
+{'quantity': 'excess', 'alpha': 0.3, 's': 0, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.124, 'slope_last_two': -1.524, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.35, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.81, 'slope_last_two': -0.527, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.4, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.9, 'slope_last_two': -0.986, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.4, 's': 1, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -1.771, 'slope_last_two': -2.193, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.425, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.834, 'slope_last_two': -0.959, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.425, 's': 1, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.383, 'slope_last_two': -1.558, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.45, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.687, 'slope_last_two': -0.931, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.45, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -1.257, 'slope_last_two': -1.518, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.45, 's': 2, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -0.906, 'slope_last_two': -0.75, 'predicted': -3}
+{'quantity': 'excess', 'alpha': 0.45, 's': 3, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -1.224, 'slope_last_two': -1.17, 'predicted': -4}
+{'quantity': 'excess', 'alpha': 0.475, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.368, 'slope_last_two': -0.495, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.475, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.574, 'slope_last_two': -0.805, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.475, 's': 2, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.724, 'slope_last_two': -1.131, 'predicted': -3}
+{'quantity': 'excess', 'alpha': 0.475, 's': 3, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.838, 'slope_last_two': -1.147, 'predicted': -4}
+{'quantity': 'excess', 'alpha': 0.49, 's': 0, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.134, 'slope_last_two': -0.204, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.49, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.184, 'slope_last_two': -0.34, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.49, 's': 2, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.196, 'slope_last_two': -0.404, 'predicted': -3}
+{'quantity': 'excess', 'alpha': 0.49, 's': 3, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -0.214, 'slope_last_two': -0.344, 'predicted': -4}

@@ -1,0 +1,18 @@
+2026-11-17 11:56:59 dynamic start: ms=[12, 14] alphas=[0.4, 0.45] L=500 ops/trial=2^24 trials=64 nsamp=200
+2026-11-17 11:57:08 dyn alpha=0.4 m=2^12 s=0: rehash=21654 per-op=2.02e-05 meanS=0 kicks/op=0.3898 fillfail=0 ok=1 (9s)
+2026-11-17 11:57:20 dyn alpha=0.4 m=2^12 s=1: rehash=853 per-op=7.94e-07 meanS=0.002563 kicks/op=1.6637 fillfail=0 ok=1 (12s)
+2026-11-17 11:57:32 dyn alpha=0.4 m=2^12 s=2: rehash=39 per-op=3.63e-08 meanS=0.002685 kicks/op=1.7243 fillfail=0 ok=1 (12s)
+2026-11-17 11:57:44 dyn alpha=0.4 m=2^12 s=3: rehash=2 per-op=1.86e-09 meanS=0.002721 kicks/op=1.7420 fillfail=0 ok=1 (12s)
+2026-11-17 11:57:56 dyn alpha=0.45 m=2^12 s=0: rehash=149974 per-op=0.00014 meanS=0 kicks/op=0.7324 fillfail=3 ok=1 (11s)
+2026-11-17 11:58:23 dyn alpha=0.45 m=2^12 s=1: rehash=21026 per-op=1.96e-05 meanS=0.01362 kicks/op=7.5130 fillfail=0 ok=1 (27s)
+2026-11-17 11:58:55 dyn alpha=0.45 m=2^12 s=2: rehash=3211 per-op=2.99e-06 meanS=0.01787 kicks/op=9.6276 fillfail=0 ok=1 (32s)
+2026-11-17 11:59:28 dyn alpha=0.45 m=2^12 s=3: rehash=611 per-op=5.69e-07 meanS=0.01897 kicks/op=10.1772 fillfail=0 ok=1 (33s)
+2026-11-17 11:59:39 dyn alpha=0.4 m=2^14 s=0: rehash=1877 per-op=1.75e-06 meanS=0 kicks/op=0.3819 fillfail=0 ok=1 (11s)
+2026-11-17 11:59:51 dyn alpha=0.4 m=2^14 s=1: rehash=27 per-op=2.51e-08 meanS=0.0007778 kicks/op=0.7705 fillfail=0 ok=1 (12s)
+2026-11-17 12:00:02 dyn alpha=0.4 m=2^14 s=2: rehash=1 per-op=9.31e-10 meanS=0.0007637 kicks/op=0.7634 fillfail=0 ok=1 (12s)
+2026-11-17 12:00:13 dyn alpha=0.4 m=2^14 s=3: rehash=0 per-op=0 meanS=0.0007658 kicks/op=0.7644 fillfail=0 ok=1 (10s)
+2026-11-17 12:00:25 dyn alpha=0.45 m=2^14 s=0: rehash=21058 per-op=1.96e-05 meanS=0 kicks/op=0.6883 fillfail=0 ok=1 (12s)
+2026-11-17 12:00:43 dyn alpha=0.45 m=2^14 s=1: rehash=1683 per-op=1.57e-06 meanS=0.006118 kicks/op=3.7496 fillfail=0 ok=1 (18s)
+2026-11-17 12:01:03 dyn alpha=0.45 m=2^14 s=2: rehash=165 per-op=1.54e-07 meanS=0.006944 kicks/op=4.1624 fillfail=0 ok=1 (20s)
+2026-11-17 12:01:23 dyn alpha=0.45 m=2^14 s=3: rehash=19 per-op=1.77e-08 meanS=0.007147 kicks/op=4.2638 fillfail=0 ok=1 (21s)
+2026-11-17 12:01:23 dynamic done in 265s

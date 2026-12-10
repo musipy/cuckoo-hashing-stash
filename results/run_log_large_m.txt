@@ -1,0 +1,27 @@
+m= 65536 a=0.400 T=   32768 s0:5 s1:0 s2:0 s3:0  kicks/ins=0.0629 (7.8s)
+m= 65536 a=0.425 T=   32768 s0:6 s1:0 s2:0 s3:0  kicks/ins=0.0795 (7.7s)
+m= 65536 a=0.450 T=   32768 s0:43 s1:2 s2:0 s3:0  kicks/ins=0.1014 (8.4s)
+m=131072 a=0.400 T=   16384 s0:1 s1:0 s2:0 s3:0  kicks/ins=0.0628 (8.2s)
+m=131072 a=0.425 T=   16384 s0:4 s1:0 s2:0 s3:0  kicks/ins=0.0795 (9.2s)
+m=131072 a=0.450 T=   16384 s0:9 s1:0 s2:0 s3:0  kicks/ins=0.1014 (9.6s)
+m=262144 a=0.400 T=    8192 s0:0 s1:0 s2:0 s3:0  kicks/ins=0.0629 (9.7s)
+m=262144 a=0.425 T=    8192 s0:0 s1:0 s2:0 s3:0  kicks/ins=0.0795 (10.6s)
+m=262144 a=0.450 T=    8192 s0:4 s1:0 s2:0 s3:0  kicks/ins=0.1014 (11.2s)
+slopes (combined with prior sweep):
+{'quantity': 'stash', 'alpha': 0.4, 's': 0, 'points': 6, 'm_min': 1024, 'm_max': 65536, 'slope_fit': -0.844, 'slope_last_two': -1.35, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.4, 's': 1, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.348, 'slope_last_two': -0.222, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.425, 's': 0, 'points': 7, 'm_min': 1024, 'm_max': 131072, 'slope_fit': -0.865, 'slope_last_two': 0.415, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.425, 's': 1, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.383, 'slope_last_two': -1.558, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.45, 's': 0, 'points': 8, 'm_min': 1024, 'm_max': 262144, 'slope_fit': -0.759, 'slope_last_two': -0.17, 'predicted': -1}
+{'quantity': 'stash', 'alpha': 0.45, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -1.257, 'slope_last_two': -1.518, 'predicted': -2}
+{'quantity': 'stash', 'alpha': 0.45, 's': 2, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -0.906, 'slope_last_two': -0.75, 'predicted': -3}
+{'quantity': 'stash', 'alpha': 0.45, 's': 3, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -1.224, 'slope_last_two': -1.17, 'predicted': -4}
+{'quantity': 'excess', 'alpha': 0.4, 's': 0, 'points': 6, 'm_min': 1024, 'm_max': 65536, 'slope_fit': -0.844, 'slope_last_two': -1.35, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.4, 's': 1, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.348, 'slope_last_two': -0.222, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.425, 's': 0, 'points': 7, 'm_min': 1024, 'm_max': 131072, 'slope_fit': -0.865, 'slope_last_two': 0.415, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.425, 's': 1, 'points': 4, 'm_min': 1024, 'm_max': 8192, 'slope_fit': -1.383, 'slope_last_two': -1.558, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.45, 's': 0, 'points': 8, 'm_min': 1024, 'm_max': 262144, 'slope_fit': -0.759, 'slope_last_two': -0.17, 'predicted': -1}
+{'quantity': 'excess', 'alpha': 0.45, 's': 1, 'points': 5, 'm_min': 1024, 'm_max': 16384, 'slope_fit': -1.257, 'slope_last_two': -1.518, 'predicted': -2}
+{'quantity': 'excess', 'alpha': 0.45, 's': 2, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -0.906, 'slope_last_two': -0.75, 'predicted': -3}
+{'quantity': 'excess', 'alpha': 0.45, 's': 3, 'points': 3, 'm_min': 1024, 'm_max': 4096, 'slope_fit': -1.224, 'slope_last_two': -1.17, 'predicted': -4}
+done in 82s

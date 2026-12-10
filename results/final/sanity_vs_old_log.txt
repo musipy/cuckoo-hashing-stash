@@ -1,0 +1,1 @@
+63 comparisons with >=5 total failures: max|z|=2.24, #|z|>2: 3, #|z|>3: 0, mean z=-0.07, sd z=0.89; 315s

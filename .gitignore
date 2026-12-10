@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.numba_cache/
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# smoke-test outputs (python reproduce.py --quick)
+*_quick.csv
+*_quick.txt
+results/final/quick/
+figures/final/quick/
+
+# papers I read (not for the public repo)
+papers/
+
+# macOS
+.DS_Store
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# local only: paper sources and legacy scripts (not in the public repo)
+code/legacy/
+final_overleaf_upload/
+*.tex
+*.bib
+*.sty
+*.bst
+*.zip
+progress_report_iclr*.pdf
+report.pdf
