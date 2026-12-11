@@ -14,7 +14,8 @@ Pr[S > s], where S is the stash size a build ends up needing, for three experime
 
 - **Final paper (PDF):** [`CSCI 6220 Final Paper Harika Muthalraj.pdf`](CSCI%206220%20Final%20Paper%20Harika%20Muthalraj.pdf)
 - **Code:** https://github.com/musipy/cuckoo-hashing-stash
-- **Talk recording:** TODO (link)
+- **Talk recording:** https://rpi.box.com/s/n2ocx3wc3wwhdmrcivshevt261wwwn5y
+- **Presentation slides (PDF):** [`CSCI 6220 Presentation Slides Harika Muthalraj.pdf`](CSCI%206220%20Presentation%20Slides%20Harika%20Muthalraj.pdf)
 
 ## Setup
 
